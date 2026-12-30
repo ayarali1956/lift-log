@@ -3,10 +3,10 @@
 // IMPORTANT: change VERSION whenever any app file changes. That is what tells
 // phones to fetch the new files. Your workouts live elsewhere (see store.js)
 // and are never touched by an update.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = `lift-log-${VERSION}`;
 const FILES = ['./', 'index.html', 'app.css', 'app.js', 'logic.js', 'store.js',
-  'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
+  'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
   // All files or none, so you never get half of one version and half of another.
